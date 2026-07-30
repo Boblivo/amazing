@@ -1,0 +1,21 @@
+# Maze width
+WIDTH=20
+
+# Maze height
+HEIGHT=15
+
+# Entry coordinates (x,y)
+ENTRY=0,0
+
+# Exit coordinates (x,y)
+EXIT=6,6
+
+# Output filename
+OUTPUT_FILE=maze1.txt
+
+# Is the maze perfect?
+PERFECT=False
+
+# Seed
+#SEED=42
+
